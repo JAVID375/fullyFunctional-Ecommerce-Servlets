@@ -1,0 +1,27 @@
+# Ignore build output
+/build/
+
+# Ignore Eclipse specific files
+.project
+.classpath
+.settings/
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore IntelliJ IDEA files (if you ever open project in IDEA)
+*.iml
+.idea/
+
+# Ignore target folder (if using Maven)
+target/
+
+# Ignore compiled class files
+*.class
+

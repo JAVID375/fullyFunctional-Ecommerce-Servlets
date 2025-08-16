@@ -1,0 +1,22 @@
+/* Ensure the page fills the viewport and has no default margins */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Centering container */
+body {
+  display: flex;
+  justify-content: center; /* horizontal centering */
+  align-items: center;     /* vertical centering */
+}
+
+/* Your #ram styling */
+#ram {
+  background-color: black;
+  color: white;            /* ensures text/button is visible */
+  padding:20px;
+  /* Optional: give width to visualize it better */
+  width: 300px;
+  text-align: center;
+}
